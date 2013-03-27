@@ -6,5 +6,6 @@ First of all, you need to jailbreak your kindle.
 KPVBooklet's installation process is very similar to jailbreak.
 
   1. download Booklet package from [here](https://code.google.com/p/kpvbooklet-package/downloads/list)
-  2. copy `update_kpvbooklet_x.x.x_install.bin` into root directory
-  3. update your kindle via the menu: `Menu> Settings> Menu> Update Your Kindle` (notice: DO NOT install via restart)
+  1. copy `update_kpvbooklet_x.x.x_install.bin` file into kindle's root directory
+  1. update your kindle via the menu: `Menu> Settings> Menu> Update Your Kindle` 
+    * (notice: **DO NOT** install via restart)
